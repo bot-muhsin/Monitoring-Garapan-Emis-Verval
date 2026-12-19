@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="id" translate="no">
+<html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="google" content="notranslate" />
   <title>Monitoring Garapan Emis-Verval PD</title>
   <link rel="icon" href="https://i.ibb.co.com/Xkdw72fM/Profil-Emis-SPM.png" />
   <style>
@@ -32,16 +31,14 @@
 </head>
 <body>
   <div class="iframe-container">
-    <!-- Layar penuh cukup lewat allow="fullscreen". Jangan menambahkan atribut allowfullscreen:
-         bila keduanya ada, Chrome mencatat peringatan "Allow attribute will take precedence over 'allowfullscreen'". -->
     <iframe
       id="app"
-      title="Monitoring Garapan Emis-Verval PD"
       src="https://script.google.com/macros/s/AKfycbzMcNwsd0pNUZRPaYA8EYvy8WNiCQyxIGUvDzqkqCHoe598iZXVYrebkVfz3zwEQGFqvQ/exec"
       scrolling="yes"
+      allowfullscreen="true"
       webkitallowfullscreen="true"
       mozallowfullscreen="true"
-      allow="fullscreen; camera; microphone; geolocation">
+      allow="fullscreen; camera; microphone; display-capture; geolocation;">
     </iframe>
   </div>
 </body>
